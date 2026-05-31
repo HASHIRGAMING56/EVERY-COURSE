@@ -1,0 +1,38 @@
+<!doctype html>
+<html>
+<head>
+<style>
+body{
+background: linear-gradient(to right, purple, blue);
+color:white;
+text-alingn:center;
+font-family:Arial;
+}
+</style>
+</head>
+<body>
+<H1><CENTER><u> NOVA AI </u></CENTER></H1>
+<h1><center> YOU CAN GET HELP FROM HERE </CENTER><H1>
+<br><br>
+<center><input type="text" id="question"
+placeholder="Ask study question"></center>
+<center><button onclick=spawnText()>ASK AI</button></center>
+<div id="box"></div>
+<script>
+function spawnText(){
+var q =
+document.getElementById("question").value.toLowerCase();
+var answer = {
+math:"MATH IS JUST ABOUT NUMBERS AND SYMBOLS",
+science:"SCIENCE IS JUST ABOUT FUN",
+physics:"IT IS JUST FORCE AND ENERGY"
+};
+document.getElementById("box").innerHTML =
+answers[q] "ASK MATH SCIENCE PHYSICS";
+
+}
+
+</script>
+<h3><div style="position:fixed; bottom:10px; right:10px;">PRESS REFRESH TO CLEAR TEXT<br>PLEASE ASK IN SMALL LETTERS ONLY.</div></h3>
+</body>
+</html>
